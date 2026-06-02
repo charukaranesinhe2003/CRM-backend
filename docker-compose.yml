@@ -1,0 +1,207 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: crm_postgres
+    environment:
+      POSTGRES_USER: crm_user
+      POSTGRES_PASSWORD: crm_password
+      POSTGRES_DB: crm_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - crm_network
+
+  admin-service:
+    build:
+      context: ./services/admin-service
+      dockerfile: Dockerfile
+    container_name: admin_service
+    ports:
+      - "3001:3001"
+    environment:
+      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
+      NODE_ENV: development
+      SERVICE_PORT: 3001
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
+    volumes:
+      - ./services/admin-service:/app
+      - /app/node_modules
+
+  analytics-service:
+    build:
+      context: ./services/analytics-service
+      dockerfile: Dockerfile
+    container_name: analytics_service
+    ports:
+      - "3002:3002"
+    environment:
+      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
+      NODE_ENV: development
+      SERVICE_PORT: 3002
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
+    volumes:
+      - ./services/analytics-service:/app
+      - /app/node_modules
+
+  social-media-service:
+    build:
+      context: ./services/social-media-service
+      dockerfile: Dockerfile
+    container_name: social_media_service
+    ports:
+      - "3003:3003"
+    environment:
+      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
+      NODE_ENV: development
+      SERVICE_PORT: 3003
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
+    volumes:
+      - ./services/social-media-service:/app
+      - /app/node_modules
+
+  content-service:
+    build:
+      context: ./services/content-service
+      dockerfile: Dockerfile
+    container_name: content_service
+    ports:
+      - "3004:3004"
+    environment:
+      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
+      NODE_ENV: development
+      SERVICE_PORT: 3004
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
+    volumes:
+      - ./services/content-service:/app
+      - /app/node_modules
+
+  crm-service:
+    build:
+      context: ./services/crm-service
+      dockerfile: Dockerfile
+    container_name: crm_service
+    ports:
+      - "3005:3005"
+    environment:
+      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
+      NODE_ENV: development
+      SERVICE_PORT: 3005
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
+    volumes:
+      - ./services/crm-service:/app
+      - /app/node_modules
+
+  automation-service:
+    build:
+      context: ./services/automation-service
+      dockerfile: Dockerfile
+    container_name: automation_service
+    ports:
+      - "3006:3006"
+    environment:
+      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
+      NODE_ENV: development
+      SERVICE_PORT: 3006
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
+    volumes:
+      - ./services/automation-service:/app
+      - /app/node_modules
+
+  campaign-service:
+    build:
+      context: ./services/campaign-service
+      dockerfile: Dockerfile
+    container_name: campaign_service
+    ports:
+      - "3007:3007"
+    environment:
+      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
+      NODE_ENV: development
+      SERVICE_PORT: 3007
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
+    volumes:
+      - ./services/campaign-service:/app
+      - /app/node_modules
+
+  engagement-service:
+    build:
+      context: ./services/engagement-service
+      dockerfile: Dockerfile
+    container_name: engagement_service
+    ports:
+      - "3008:3008"
+    environment:
+      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
+      NODE_ENV: development
+      SERVICE_PORT: 3008
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
+    volumes:
+      - ./services/engagement-service:/app
+      - /app/node_modules
+
+  api-gateway:
+    build:
+      context: ./services/api-gateway
+      dockerfile: Dockerfile
+    container_name: api_gateway
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: development
+      ADMIN_SERVICE_URL: http://admin-service:3001
+      ANALYTICS_SERVICE_URL: http://analytics-service:3002
+      SOCIAL_MEDIA_SERVICE_URL: http://social-media-service:3003
+      CONTENT_SERVICE_URL: http://content-service:3004
+      CRM_SERVICE_URL: http://crm-service:3005
+      AUTOMATION_SERVICE_URL: http://automation-service:3006
+      CAMPAIGN_SERVICE_URL: http://campaign-service:3007
+      ENGAGEMENT_SERVICE_URL: http://engagement-service:3008
+    depends_on:
+      - admin-service
+      - analytics-service
+      - social-media-service
+      - content-service
+      - crm-service
+      - automation-service
+      - campaign-service
+      - engagement-service
+    networks:
+      - crm_network
+    volumes:
+      - ./services/api-gateway:/app
+      - /app/node_modules
+
+volumes:
+  postgres_data:
+
+networks:
+  crm_network:
+    driver: bridge
