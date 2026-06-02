@@ -1,0 +1,806 @@
+﻿analytics_service  | 
+analytics_service  | > analytics-service@1.0.0 start
+analytics_service  | > node dist/main.js
+analytics_service  | 
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +696ms[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +20ms[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +509ms[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAnalyticsController {/analytics}:[39m[38;5;3m +120ms[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/analytics, GET} route[39m[38;5;3m +8ms[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +31ms[39m
+analytics_service  | Analytics Service running on port 3002
+analytics_service  | npm error path /app
+analytics_service  | npm error command failed
+analytics_service  | npm error signal SIGTERM
+analytics_service  | npm error command sh -c node dist/main.js
+analytics_service  | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-01T18_10_31_036Z-debug-0.log
+analytics_service  | 
+analytics_service  | > analytics-service@1.0.0 start
+analytics_service  | > node dist/main.js
+analytics_service  | 
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +251ms[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +478ms[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAnalyticsController {/analytics}:[39m[38;5;3m +17ms[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/analytics, GET} route[39m[38;5;3m +12ms[39m
+analytics_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +12ms[39m
+analytics_service  | Analytics Service running on port 3002
+engagement_service  | 
+engagement_service  | > engagement-service@1.0.0 start
+engagement_service  | > node dist/main.js
+engagement_service  | 
+engagement_service  | [32m[Nest] 17  - [39m06/01/2026, 6:10:49 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+engagement_service  | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +716ms[39m
+engagement_service  | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+engagement_service  | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +464ms[39m
+engagement_service  | [32m[Nest] 17  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEngagementController {/engagement}:[39m[38;5;3m +21ms[39m
+engagement_service  | [32m[Nest] 17  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/engagement/messages, GET} route[39m[38;5;3m +20ms[39m
+engagement_service  | [32m[Nest] 17  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +20ms[39m
+engagement_service  | Engagement Service running on port 3008
+engagement_service  | npm error path /app
+engagement_service  | npm error command failed
+engagement_service  | npm error signal SIGTERM
+engagement_service  | npm error command sh -c node dist/main.js
+engagement_service  | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-01T18_10_32_718Z-debug-0.log
+engagement_service  | 
+engagement_service  | > engagement-service@1.0.0 start
+engagement_service  | > node dist/main.js
+engagement_service  | 
+engagement_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+engagement_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +352ms[39m
+engagement_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +8ms[39m
+engagement_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +303ms[39m
+engagement_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEngagementController {/engagement}:[39m[38;5;3m +29ms[39m
+engagement_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/engagement/messages, GET} route[39m[38;5;3m +16ms[39m
+engagement_service  | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +15ms[39m
+engagement_service  | Engagement Service running on port 3008
+unified_inbox_service  | Environment variables loaded from .env
+unified_inbox_service  | Prisma schema loaded from prisma/schema.prisma
+unified_inbox_service  | Datasource "db": PostgreSQL database "crm_db", schema "unified_inbox" at "postgres:5432"
+unified_inbox_service  | 
+unified_inbox_service  | 1 migration found in prisma/migrations
+unified_inbox_service  | 
+unified_inbox_service  | 
+unified_inbox_service  | No pending migrations to apply.
+unified_inbox_service  | 
+unified_inbox_service  |  Error  ENOMEM: not enough memory, scandir '/app/dist'
+unified_inbox_service  | 
+unified_inbox_service  | Environment variables loaded from .env
+unified_inbox_service  | Prisma schema loaded from prisma/schema.prisma
+unified_inbox_service  | Datasource "db": PostgreSQL database "crm_db", schema "unified_inbox" at "postgres:5432"
+unified_inbox_service  | 
+unified_inbox_service  | 1 migration found in prisma/migrations
+unified_inbox_service  | 
+unified_inbox_service  | 
+unified_inbox_service  | No pending migrations to apply.
+unified_inbox_service  | ΓöîΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÉ
+unified_inbox_service  | Γöé  Update available 5.22.0 -> 7.8.0                       Γöé
+unified_inbox_service  | Γöé                                                         Γöé
+unified_inbox_service  | Γöé  This is a major update - please follow the guide at    Γöé
+unified_inbox_service  | Γöé  https://pris.ly/d/major-version-upgrade                Γöé
+unified_inbox_service  | Γöé                                                         Γöé
+unified_inbox_service  | Γöé  Run the following to update                            Γöé
+unified_inbox_service  | Γöé    npm i --save-dev prisma@latest                       Γöé
+unified_inbox_service  | Γöé    npm i @prisma/client@latest                          Γöé
+unified_inbox_service  | ΓööΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÿ
+unified_inbox_service  | [2J[3J[H[[90m6:17:34 PM[0m] Starting compilation in watch mode...
+unified_inbox_service  | 
+unified_inbox_service  | [[90m6:17:41 PM[0m] Found 0 errors. Watching for file changes.
+unified_inbox_service  | 
+unified_inbox_service  | node:internal/modules/cjs/loader:1143
+unified_inbox_service  |   throw err;
+unified_inbox_service  |   ^
+unified_inbox_service  | 
+unified_inbox_service  | Error: Cannot find module '/app/dist/main'
+unified_inbox_service  |     at Module._resolveFilename (node:internal/modules/cjs/loader:1140:15)
+unified_inbox_service  |     at Module._load (node:internal/modules/cjs/loader:981:27)
+unified_inbox_service  |     at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)
+unified_inbox_service  |     at node:internal/main/run_main_module:28:49 {
+unified_inbox_service  |   code: 'MODULE_NOT_FOUND',
+unified_inbox_service  |   requireStack: []
+unified_inbox_service  | }
+unified_inbox_service  | 
+unified_inbox_service  | Node.js v18.20.8
+crm_redis              | 1:C 01 Jun 2026 06:35:09.999 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+crm_redis              | 1:C 01 Jun 2026 06:35:09.999 * Redis version=7.4.9, bits=64, commit=00000000, modified=0, pid=1, just started
+crm_redis              | 1:C 01 Jun 2026 06:35:09.999 # Warning: no config file specified, using the default config. In order to specify a config file use redis-server /path/to/redis.conf
+crm_redis              | 1:M 01 Jun 2026 06:35:10.000 * monotonic clock: POSIX clock_gettime
+crm_redis              | 1:M 01 Jun 2026 06:35:10.009 * Running mode=standalone, port=6379.
+crm_redis              | 1:M 01 Jun 2026 06:35:10.010 * Server initialized
+crm_redis              | 1:M 01 Jun 2026 06:35:10.012 * Ready to accept connections tcp
+crm_redis              | 1:M 01 Jun 2026 07:35:11.092 * 1 changes in 3600 seconds. Saving...
+crm_redis              | 1:M 01 Jun 2026 07:35:11.172 * Background saving started by pid 16
+crm_redis              | 16:C 01 Jun 2026 07:35:11.307 * DB saved on disk
+crm_redis              | 16:C 01 Jun 2026 07:35:11.308 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+crm_redis              | 1:M 01 Jun 2026 07:35:11.387 * Background saving terminated with success
+crm_redis              | 1:C 01 Jun 2026 17:33:44.600 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+crm_redis              | 1:C 01 Jun 2026 17:33:44.601 * Redis version=7.4.9, bits=64, commit=00000000, modified=0, pid=1, just started
+crm_redis              | 1:C 01 Jun 2026 17:33:44.601 # Warning: no config file specified, using the default config. In order to specify a config file use redis-server /path/to/redis.conf
+crm_redis              | 1:M 01 Jun 2026 17:33:44.601 * monotonic clock: POSIX clock_gettime
+crm_redis              | 1:M 01 Jun 2026 17:33:44.658 * Running mode=standalone, port=6379.
+crm_redis              | 1:M 01 Jun 2026 17:33:44.660 * Server initialized
+crm_redis              | 1:M 01 Jun 2026 17:33:44.675 * Loading RDB produced by version 7.4.9
+crm_redis              | 1:M 01 Jun 2026 17:33:44.675 * RDB age 35913 seconds
+crm_redis              | 1:M 01 Jun 2026 17:33:44.675 * RDB memory usage when created 0.98 Mb
+crm_redis              | 1:M 01 Jun 2026 17:33:44.676 * Done loading RDB, keys loaded: 1, keys expired: 0.
+crm_redis              | 1:M 01 Jun 2026 17:33:44.676 * DB loaded from disk: 0.016 seconds
+crm_redis              | 1:M 01 Jun 2026 17:33:44.676 * Ready to accept connections tcp
+crm_redis              | 1:signal-handler (1780337839) Received SIGTERM scheduling shutdown...
+crm_redis              | 1:M 01 Jun 2026 18:17:19.992 * User requested shutdown...
+crm_redis              | 1:M 01 Jun 2026 18:17:19.995 * Saving the final RDB snapshot before exiting.
+crm_redis              | 1:M 01 Jun 2026 18:17:20.009 * DB saved on disk
+crm_redis              | 1:M 01 Jun 2026 18:17:20.010 # Redis is now ready to exit, bye bye...
+crm_redis              | 1:C 01 Jun 2026 18:17:22.650 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+crm_redis              | 1:C 01 Jun 2026 18:17:22.650 * Redis version=7.4.9, bits=64, commit=00000000, modified=0, pid=1, just started
+crm_redis              | 1:C 01 Jun 2026 18:17:22.650 # Warning: no config file specified, using the default config. In order to specify a config file use redis-server /path/to/redis.conf
+crm_redis              | 1:M 01 Jun 2026 18:17:22.651 * monotonic clock: POSIX clock_gettime
+crm_redis              | 1:M 01 Jun 2026 18:17:22.661 * Running mode=standalone, port=6379.
+contact_service        | [2J[3J[H[[90m6:10:53 PM[0m] Starting compilation in watch mode...
+crm_redis              | 1:M 01 Jun 2026 18:17:22.663 * Server initialized
+crm_redis              | 1:M 01 Jun 2026 18:17:22.665 * Loading RDB produced by version 7.4.9
+contact_service        | 
+contact_service        | [[90m6:10:53 PM[0m] Found 0 errors. Watching for file changes.
+contact_service        | 
+contact_service        | node:internal/modules/cjs/loader:1143
+contact_service        |   throw err;
+contact_service        |   ^
+contact_service        | 
+contact_service        | Error: Cannot find module '/app/dist/main'
+contact_service        |     at Module._resolveFilename (node:internal/modules/cjs/loader:1140:15)
+contact_service        |     at Module._load (node:internal/modules/cjs/loader:981:27)
+contact_service        |     at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)
+contact_service        |     at node:internal/main/run_main_module:28:49 {
+contact_service        |   code: 'MODULE_NOT_FOUND',
+contact_service        |   requireStack: []
+crm_service            | 
+crm_service            | > crm-service@1.0.0 start
+crm_service            | > node dist/main.js
+crm_service            | 
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:49 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:49 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +355ms[39m
+crm_service            | (node:17) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+crm_service            | (Use `node --trace-deprecation ...` to show where the warning was created)
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +1118ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +19ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +4ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCrmController {/crm}:[39m[38;5;3m +15ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts, GET} route[39m[38;5;3m +34ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/search, GET} route[39m[38;5;3m +16ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id, GET} route[39m[38;5;3m +4ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts, POST} route[39m[38;5;3m +11ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id, PUT} route[39m[38;5;3m +15ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id, DELETE} route[39m[38;5;3m +4ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id/interactions, GET} route[39m[38;5;3m +38ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id/interactions, POST} route[39m[38;5;3m +16ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/deals, GET} route[39m[38;5;3m +3ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id/deals, POST} route[39m[38;5;3m +4ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/deals/:id/stage, PUT} route[39m[38;5;3m +32ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/deals/:id, PUT} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/pipeline/stages, GET} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/pipeline/stages, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/tags, GET} route[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/tags, POST} route[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments, GET} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments/:id, PUT} route[39m[38;5;3m +4ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments/:id, DELETE} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments/:id/evaluate, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments/preview, POST} route[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments/:id/contacts, PUT} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id/calculate-score, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/settings, GET} route[39m[38;5;3m +2ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/settings, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/leads, GET} route[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/export/csv, GET} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/import/csv, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/export/vcf, GET} route[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/import/vcf, POST} route[39m[38;5;3m +5ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/seed/interactions, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 17  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +11ms[39m
+crm_service            | CRM Service running on port 3005
+crm_service            | npm error path /app
+crm_service            | npm error command failed
+crm_service            | npm error signal SIGTERM
+crm_service            | npm error command sh -c node dist/main.js
+crm_service            | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-01T18_10_31_214Z-debug-0.log
+crm_service            | 
+crm_service            | > crm-service@1.0.0 start
+crm_service            | > node dist/main.js
+crm_service            | 
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +448ms[39m
+crm_service            | (node:19) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+crm_service            | (Use `node --trace-deprecation ...` to show where the warning was created)
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +449ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +5ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCrmController {/crm}:[39m[38;5;3m +6ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts, GET} route[39m[38;5;3m +5ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/search, GET} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id, GET} route[39m[38;5;3m +3ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id, PUT} route[39m[38;5;3m +3ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id, DELETE} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id/interactions, GET} route[39m[38;5;3m +2ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id/interactions, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/deals, GET} route[39m[38;5;3m +2ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id/deals, POST} route[39m[38;5;3m +2ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/deals/:id/stage, PUT} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/deals/:id, PUT} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/pipeline/stages, GET} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/pipeline/stages, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/tags, GET} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/tags, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments, GET} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments, POST} route[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments/:id, PUT} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments/:id, DELETE} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments/:id/evaluate, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments/preview, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/segments/:id/contacts, PUT} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/:id/calculate-score, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/settings, GET} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/settings, POST} route[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/leads, GET} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/export/csv, GET} route[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/import/csv, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/export/vcf, GET} route[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/contacts/import/vcf, POST} route[39m[38;5;3m +1ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/crm/seed/interactions, POST} route[39m[38;5;3m +0ms[39m
+crm_service            | [32m[Nest] 19  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +8ms[39m
+crm_service            | CRM Service running on port 3005
+crm_redis              | 1:M 01 Jun 2026 18:17:22.665 * RDB age 2 seconds
+crm_redis              | 1:M 01 Jun 2026 18:17:22.665 * RDB memory usage when created 1.43 Mb
+crm_redis              | 1:M 01 Jun 2026 18:17:22.665 * Done loading RDB, keys loaded: 2, keys expired: 0.
+crm_redis              | 1:M 01 Jun 2026 18:17:22.666 * DB loaded from disk: 0.002 seconds
+crm_redis              | 1:M 01 Jun 2026 18:17:22.666 * Ready to accept connections tcp
+contact_service        | }
+contact_service        | 
+contact_service        | Node.js v18.20.8
+contact_service        | [2J[3J[H[[90m6:17:30 PM[0m] Starting compilation in watch mode...
+contact_service        | 
+contact_service        | [[90m6:17:42 PM[0m] Found 0 errors. Watching for file changes.
+contact_service        | 
+contact_service        | [32m[Nest] 18  - [39m06/01/2026, 6:17:44 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+api_gateway            | 
+api_gateway            | > api-gateway@1.0.0 start
+api_gateway            | > node dist/main.js
+api_gateway            | 
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +145ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHttpModule dependencies initialized[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProxyModule dependencies initialized[39m[38;5;3m +2ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProxyController {/}:[39m[38;5;3m +110ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/health, GET} route[39m[38;5;3m +10ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contacts, GET} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contacts/:id, GET} route[39m[38;5;3m +10ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contacts, POST} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contacts/:id, PUT} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contacts/:id, DELETE} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings, GET} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/company, PUT} route[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/*, ALL} route[39m[38;5;3m +2ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/admin/*, ALL} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/*, ALL} route[39m[38;5;3m +16ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/*, ALL} route[39m[38;5;3m +2ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/social-media/*, ALL} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns, ALL} route[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/*, ALL} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +3ms[39m
+api_gateway            | API Gateway running on port 3000
+api_gateway            | npm error path /app
+api_gateway            | npm error command failed
+api_gateway            | npm error signal SIGTERM
+api_gateway            | npm error command sh -c node dist/main.js
+api_gateway            | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-01T18_10_38_613Z-debug-0.log
+api_gateway            | 
+api_gateway            | > api-gateway@1.0.0 start
+api_gateway            | > node dist/main.js
+api_gateway            | 
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +84ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHttpModule dependencies initialized[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProxyModule dependencies initialized[39m[38;5;3m +7ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProxyController {/}:[39m[38;5;3m +45ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/health, GET} route[39m[38;5;3m +9ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contacts, GET} route[39m[38;5;3m +2ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contacts/:id, GET} route[39m[38;5;3m +5ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contacts, POST} route[39m[38;5;3m +3ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contacts/:id, PUT} route[39m[38;5;3m +2ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contacts/:id, DELETE} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings, GET} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/company, PUT} route[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/*, ALL} route[39m[38;5;3m +2ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/admin/*, ALL} route[39m[38;5;3m +15ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/*, ALL} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/*, ALL} route[39m[38;5;3m +2ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/social-media/*, ALL} route[39m[38;5;3m +3ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns, ALL} route[39m[38;5;3m +1ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/*, ALL} route[39m[38;5;3m +0ms[39m
+api_gateway            | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +12ms[39m
+api_gateway            | API Gateway running on port 3000
+crm_postgres           | The files belonging to this database system will be owned by user "postgres".
+crm_postgres           | This user must also own the server process.
+crm_postgres           | 
+crm_postgres           | The database cluster will be initialized with locale "en_US.utf8".
+crm_postgres           | The default database encoding has accordingly been set to "UTF8".
+crm_postgres           | The default text search configuration will be set to "english".
+crm_postgres           | 
+crm_postgres           | Data page checksums are disabled.
+crm_postgres           | 
+crm_postgres           | fixing permissions on existing directory /var/lib/postgresql/data ... ok
+crm_postgres           | creating subdirectories ... ok
+crm_postgres           | selecting dynamic shared memory implementation ... posix
+crm_postgres           | selecting default max_connections ... 100
+crm_postgres           | selecting default shared_buffers ... 128MB
+crm_postgres           | selecting default time zone ... UTC
+crm_postgres           | creating configuration files ... ok
+crm_postgres           | running bootstrap script ... ok
+crm_postgres           | sh: locale: not found
+crm_postgres           | 2026-06-01 06:35:13.431 UTC [35] WARNING:  no usable system locales were found
+crm_postgres           | performing post-bootstrap initialization ... ok
+crm_postgres           | syncing data to disk ... ok
+crm_postgres           | 
+crm_postgres           | initdb: warning: enabling "trust" authentication for local connections
+crm_postgres           | initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+crm_postgres           | 
+crm_postgres           | Success. You can now start the database server using:
+crm_postgres           | 
+crm_postgres           |     pg_ctl -D /var/lib/postgresql/data -l logfile start
+crm_postgres           | 
+crm_postgres           | waiting for server to start....2026-06-01 06:35:24.844 UTC [41] LOG:  starting PostgreSQL 15.18 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+crm_postgres           | 2026-06-01 06:35:24.880 UTC [41] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+crm_postgres           | 2026-06-01 06:35:24.976 UTC [44] LOG:  database system was shut down at 2026-06-01 06:35:15 UTC
+crm_postgres           | 2026-06-01 06:35:25.007 UTC [41] LOG:  database system is ready to accept connections
+crm_postgres           |  done
+crm_postgres           | server started
+crm_postgres           | CREATE DATABASE
+crm_postgres           | 
+crm_postgres           | 
+crm_postgres           | /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+crm_postgres           | 
+crm_postgres           | waiting for server to shut down....2026-06-01 06:35:25.361 UTC [41] LOG:  received fast shutdown request
+crm_postgres           | 2026-06-01 06:35:25.368 UTC [41] LOG:  aborting any active transactions
+crm_postgres           | 2026-06-01 06:35:25.372 UTC [41] LOG:  background worker "logical replication launcher" (PID 47) exited with exit code 1
+crm_postgres           | 2026-06-01 06:35:25.383 UTC [42] LOG:  shutting down
+crm_postgres           | 2026-06-01 06:35:25.397 UTC [42] LOG:  checkpoint starting: shutdown immediate
+crm_postgres           | .2026-06-01 06:35:27.252 UTC [42] LOG:  checkpoint complete: wrote 921 buffers (5.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.159 s, sync=1.600 s, total=1.870 s; sync files=301, longest=0.035 s, average=0.006 s; distance=4238 kB, estimate=4238 kB
+crm_postgres           | 2026-06-01 06:35:27.274 UTC [41] LOG:  database system is shut down
+crm_postgres           |  done
+crm_postgres           | server stopped
+crm_postgres           | 
+crm_postgres           | PostgreSQL init process complete; ready for start up.
+crm_postgres           | 
+crm_postgres           | 2026-06-01 06:35:27.370 UTC [1] LOG:  starting PostgreSQL 15.18 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+crm_postgres           | 2026-06-01 06:35:27.370 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+crm_postgres           | 2026-06-01 06:35:27.370 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+crm_postgres           | 2026-06-01 06:35:27.399 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+crm_postgres           | 2026-06-01 06:35:27.447 UTC [57] LOG:  database system was shut down at 2026-06-01 06:35:27 UTC
+crm_postgres           | 2026-06-01 06:35:27.490 UTC [1] LOG:  database system is ready to accept connections
+crm_postgres           | 2026-06-01 06:40:27.494 UTC [55] LOG:  checkpoint starting: time
+crm_postgres           | 2026-06-01 06:40:47.195 UTC [55] LOG:  checkpoint complete: wrote 199 buffers (1.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=19.657 s, sync=0.037 s, total=19.701 s; sync files=176, longest=0.003 s, average=0.001 s; distance=1174 kB, estimate=1174 kB
+crm_postgres           | 2026-06-01 06:50:27.281 UTC [55] LOG:  checkpoint starting: time
+crm_postgres           | 2026-06-01 06:50:39.649 UTC [55] LOG:  checkpoint complete: wrote 108 buffers (0.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=11.342 s, sync=0.862 s, total=12.368 s; sync files=75, longest=0.099 s, average=0.012 s; distance=516 kB, estimate=1108 kB
+crm_postgres           | 
+crm_postgres           | PostgreSQL Database directory appears to contain a database; Skipping initialization
+crm_postgres           | 
+crm_postgres           | 2026-06-01 17:33:45.428 UTC [1] LOG:  starting PostgreSQL 15.18 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+crm_postgres           | 2026-06-01 17:33:45.429 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+crm_postgres           | 2026-06-01 17:33:45.430 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+crm_postgres           | 2026-06-01 17:33:45.524 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+crm_postgres           | 2026-06-01 17:33:45.633 UTC [29] LOG:  database system was interrupted; last known up at 2026-06-01 06:50:39 UTC
+crm_postgres           | 2026-06-01 17:33:49.001 UTC [29] LOG:  database system was not properly shut down; automatic recovery in progress
+crm_postgres           | 2026-06-01 17:33:49.017 UTC [29] LOG:  redo starts at 0/1AD4108
+crm_postgres           | 2026-06-01 17:33:49.017 UTC [29] LOG:  invalid record length at 0/1AD41F0: wanted 24, got 0
+crm_postgres           | 2026-06-01 17:33:49.017 UTC [29] LOG:  redo done at 0/1AD41B8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+crm_postgres           | 2026-06-01 17:33:49.111 UTC [27] LOG:  checkpoint starting: end-of-recovery immediate wait
+crm_postgres           | 2026-06-01 17:33:49.336 UTC [27] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.060 s, sync=0.020 s, total=0.243 s; sync files=2, longest=0.015 s, average=0.010 s; distance=0 kB, estimate=0 kB
+crm_postgres           | 2026-06-01 17:33:49.390 UTC [1] LOG:  database system is ready to accept connections
+crm_postgres           | 2026-06-01 17:34:16.754 UTC [34] LOG:  could not receive data from client: Connection reset by peer
+crm_postgres           | 2026-06-01 17:34:24.067 UTC [41] ERROR:  schema "content_service" does not exist at character 14
+crm_postgres           | 2026-06-01 17:34:24.067 UTC [41] STATEMENT:  CREATE TABLE "content_service"."posts" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "content" text NOT NULL, "title" text, "platforms" text NOT NULL DEFAULT '[]', "mediaUrls" text NOT NULL DEFAULT '[]', "scheduledDate" TIMESTAMP, "status" character varying(30) NOT NULL DEFAULT 'DRAFT', "approvalFeedback" character varying, "approvedBy" character varying, "rejectedBy" character varying, "approvedAt" TIMESTAMP, "rejectedAt" TIMESTAMP, "submittedBy" character varying, "isBulkImport" boolean NOT NULL DEFAULT false, "importBatchId" character varying, "platformOverrides" jsonb, "publishedAt" TIMESTAMP, "failureReason" text, "scheduledJobId" character varying, "autoOptimize" boolean NOT NULL DEFAULT false, "createdAt" TIMESTAMP NOT NULL DEFAULT now(), "updatedAt" TIMESTAMP NOT NULL DEFAULT now(), CONSTRAINT "PK_2829ac61eff60fcec60d7274b9e" PRIMARY KEY ("id"))
+crm_postgres           | 2026-06-01 17:34:27.168 UTC [42] ERROR:  schema "content_service" does not exist at character 14
+crm_postgres           | 2026-06-01 17:34:27.168 UTC [42] STATEMENT:  CREATE TABLE "content_service"."posts" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "content" text NOT NULL, "title" text, "platforms" text NOT NULL DEFAULT '[]', "mediaUrls" text NOT NULL DEFAULT '[]', "scheduledDate" TIMESTAMP, "status" character varying(30) NOT NULL DEFAULT 'DRAFT', "approvalFeedback" character varying, "approvedBy" character varying, "rejectedBy" character varying, "approvedAt" TIMESTAMP, "rejectedAt" TIMESTAMP, "submittedBy" character varying, "isBulkImport" boolean NOT NULL DEFAULT false, "importBatchId" character varying, "platformOverrides" jsonb, "publishedAt" TIMESTAMP, "failureReason" text, "scheduledJobId" character varying, "autoOptimize" boolean NOT NULL DEFAULT false, "createdAt" TIMESTAMP NOT NULL DEFAULT now(), "updatedAt" TIMESTAMP NOT NULL DEFAULT now(), CONSTRAINT "PK_2829ac61eff60fcec60d7274b9e" PRIMARY KEY ("id"))
+crm_postgres           | 2026-06-01 17:34:30.286 UTC [43] ERROR:  schema "content_service" does not exist at character 14
+crm_postgres           | 2026-06-01 17:34:30.286 UTC [43] STATEMENT:  CREATE TABLE "content_service"."posts" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "content" text NOT NULL, "title" text, "platforms" text NOT NULL DEFAULT '[]', "mediaUrls" text NOT NULL DEFAULT '[]', "scheduledDate" TIMESTAMP, "status" character varying(30) NOT NULL DEFAULT 'DRAFT', "approvalFeedback" character varying, "approvedBy" character varying, "rejectedBy" character varying, "approvedAt" TIMESTAMP, "rejectedAt" TIMESTAMP, "submittedBy" character varying, "isBulkImport" boolean NOT NULL DEFAULT false, "importBatchId" character varying, "platformOverrides" jsonb, "publishedAt" TIMESTAMP, "failureReason" text, "scheduledJobId" character varying, "autoOptimize" boolean NOT NULL DEFAULT false, "createdAt" TIMESTAMP NOT NULL DEFAULT now(), "updatedAt" TIMESTAMP NOT NULL DEFAULT now(), CONSTRAINT "PK_2829ac61eff60fcec60d7274b9e" PRIMARY KEY ("id"))
+crm_postgres           | 2026-06-01 17:34:33.367 UTC [44] ERROR:  schema "content_service" does not exist at character 14
+crm_postgres           | 2026-06-01 17:34:33.367 UTC [44] STATEMENT:  CREATE TABLE "content_service"."posts" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "content" text NOT NULL, "title" text, "platforms" text NOT NULL DEFAULT '[]', "mediaUrls" text NOT NULL DEFAULT '[]', "scheduledDate" TIMESTAMP, "status" character varying(30) NOT NULL DEFAULT 'DRAFT', "approvalFeedback" character varying, "approvedBy" character varying, "rejectedBy" character varying, "approvedAt" TIMESTAMP, "rejectedAt" TIMESTAMP, "submittedBy" character varying, "isBulkImport" boolean NOT NULL DEFAULT false, "importBatchId" character varying, "platformOverrides" jsonb, "publishedAt" TIMESTAMP, "failureReason" text, "scheduledJobId" character varying, "autoOptimize" boolean NOT NULL DEFAULT false, "createdAt" TIMESTAMP NOT NULL DEFAULT now(), "updatedAt" TIMESTAMP NOT NULL DEFAULT now(), CONSTRAINT "PK_2829ac61eff60fcec60d7274b9e" PRIMARY KEY ("id"))
+crm_postgres           | 2026-06-01 17:34:36.463 UTC [45] ERROR:  schema "content_service" does not exist at character 14
+crm_postgres           | 2026-06-01 17:34:36.463 UTC [45] STATEMENT:  CREATE TABLE "content_service"."posts" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "content" text NOT NULL, "title" text, "platforms" text NOT NULL DEFAULT '[]', "mediaUrls" text NOT NULL DEFAULT '[]', "scheduledDate" TIMESTAMP, "status" character varying(30) NOT NULL DEFAULT 'DRAFT', "approvalFeedback" character varying, "approvedBy" character varying, "rejectedBy" character varying, "approvedAt" TIMESTAMP, "rejectedAt" TIMESTAMP, "submittedBy" character varying, "isBulkImport" boolean NOT NULL DEFAULT false, "importBatchId" character varying, "platformOverrides" jsonb, "publishedAt" TIMESTAMP, "failureReason" text, "scheduledJobId" character varying, "autoOptimize" boolean NOT NULL DEFAULT false, "createdAt" TIMESTAMP NOT NULL DEFAULT now(), "updatedAt" TIMESTAMP NOT NULL DEFAULT now(), CONSTRAINT "PK_2829ac61eff60fcec60d7274b9e" PRIMARY KEY ("id"))
+crm_postgres           | 2026-06-01 17:34:39.527 UTC [46] ERROR:  schema "content_service" does not exist at character 14
+crm_postgres           | 2026-06-01 17:34:39.527 UTC [46] STATEMENT:  CREATE TABLE "content_service"."posts" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "content" text NOT NULL, "title" text, "platforms" text NOT NULL DEFAULT '[]', "mediaUrls" text NOT NULL DEFAULT '[]', "scheduledDate" TIMESTAMP, "status" character varying(30) NOT NULL DEFAULT 'DRAFT', "approvalFeedback" character varying, "approvedBy" character varying, "rejectedBy" character varying, "approvedAt" TIMESTAMP, "rejectedAt" TIMESTAMP, "submittedBy" character varying, "isBulkImport" boolean NOT NULL DEFAULT false, "importBatchId" character varying, "platformOverrides" jsonb, "publishedAt" TIMESTAMP, "failureReason" text, "scheduledJobId" character varying, "autoOptimize" boolean NOT NULL DEFAULT false, "createdAt" TIMESTAMP NOT NULL DEFAULT now(), "updatedAt" TIMESTAMP NOT NULL DEFAULT now(), CONSTRAINT "PK_2829ac61eff60fcec60d7274b9e" PRIMARY KEY ("id"))
+crm_postgres           | 2026-06-01 17:34:42.586 UTC [47] ERROR:  schema "content_service" does not exist at character 14
+crm_postgres           | 2026-06-01 17:34:42.586 UTC [47] STATEMENT:  CREATE TABLE "content_service"."posts" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "content" text NOT NULL, "title" text, "platforms" text NOT NULL DEFAULT '[]', "mediaUrls" text NOT NULL DEFAULT '[]', "scheduledDate" TIMESTAMP, "status" character varying(30) NOT NULL DEFAULT 'DRAFT', "approvalFeedback" character varying, "approvedBy" character varying, "rejectedBy" character varying, "approvedAt" TIMESTAMP, "rejectedAt" TIMESTAMP, "submittedBy" character varying, "isBulkImport" boolean NOT NULL DEFAULT false, "importBatchId" character varying, "platformOverrides" jsonb, "publishedAt" TIMESTAMP, "failureReason" text, "scheduledJobId" character varying, "autoOptimize" boolean NOT NULL DEFAULT false, "createdAt" TIMESTAMP NOT NULL DEFAULT now(), "updatedAt" TIMESTAMP NOT NULL DEFAULT now(), CONSTRAINT "PK_2829ac61eff60fcec60d7274b9e" PRIMARY KEY ("id"))
+crm_postgres           | 2026-06-01 17:34:45.626 UTC [48] ERROR:  schema "content_service" does not exist at character 14
+crm_postgres           | 2026-06-01 17:34:45.626 UTC [48] STATEMENT:  CREATE TABLE "content_service"."posts" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "content" text NOT NULL, "title" text, "platforms" text NOT NULL DEFAULT '[]', "mediaUrls" text NOT NULL DEFAULT '[]', "scheduledDate" TIMESTAMP, "status" character varying(30) NOT NULL DEFAULT 'DRAFT', "approvalFeedback" character varying, "approvedBy" character varying, "rejectedBy" character varying, "approvedAt" TIMESTAMP, "rejectedAt" TIMESTAMP, "submittedBy" character varying, "isBulkImport" boolean NOT NULL DEFAULT false, "importBatchId" character varying, "platformOverrides" jsonb, "publishedAt" TIMESTAMP, "failureReason" text, "scheduledJobId" character varying, "autoOptimize" boolean NOT NULL DEFAULT false, "createdAt" TIMESTAMP NOT NULL DEFAULT now(), "updatedAt" TIMESTAMP NOT NULL DEFAULT now(), CONSTRAINT "PK_2829ac61eff60fcec60d7274b9e" PRIMARY KEY ("id"))
+crm_postgres           | 2026-06-01 17:34:48.690 UTC [49] ERROR:  schema "content_service" does not exist at character 14
+crm_postgres           | 2026-06-01 17:34:48.690 UTC [49] STATEMENT:  CREATE TABLE "content_service"."posts" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "content" text NOT NULL, "title" text, "platforms" text NOT NULL DEFAULT '[]', "mediaUrls" text NOT NULL DEFAULT '[]', "scheduledDate" TIMESTAMP, "status" character varying(30) NOT NULL DEFAULT 'DRAFT', "approvalFeedback" character varying, "approvedBy" character varying, "rejectedBy" character varying, "approvedAt" TIMESTAMP, "rejectedAt" TIMESTAMP, "submittedBy" character varying, "isBulkImport" boolean NOT NULL DEFAULT false, "importBatchId" character varying, "platformOverrides" jsonb, "publishedAt" TIMESTAMP, "failureReason" text, "scheduledJobId" character varying, "autoOptimize" boolean NOT NULL DEFAULT false, "createdAt" TIMESTAMP NOT NULL DEFAULT now(), "updatedAt" TIMESTAMP NOT NULL DEFAULT now(), CONSTRAINT "PK_2829ac61eff60fcec60d7274b9e" PRIMARY KEY ("id"))
+crm_postgres           | 2026-06-01 17:38:49.405 UTC [27] LOG:  checkpoint starting: time
+crm_postgres           | 2026-06-01 17:38:50.133 UTC [27] LOG:  checkpoint complete: wrote 7 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.706 s, sync=0.007 s, total=0.729 s; sync files=3, longest=0.006 s, average=0.003 s; distance=17 kB, estimate=17 kB
+crm_postgres           | 2026-06-01 18:13:49.349 UTC [27] LOG:  checkpoint starting: time
+crm_postgres           | 2026-06-01 18:14:00.229 UTC [27] LOG:  checkpoint complete: wrote 109 buffers (0.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=10.849 s, sync=0.020 s, total=10.880 s; sync files=88, longest=0.002 s, average=0.001 s; distance=647 kB, estimate=647 kB
+crm_postgres           | 2026-06-01 18:17:19.941 UTC [1] LOG:  received fast shutdown request
+crm_postgres           | 2026-06-01 18:17:19.967 UTC [1] LOG:  aborting any active transactions
+crm_postgres           | 2026-06-01 18:17:19.997 UTC [1] LOG:  background worker "logical replication launcher" (PID 32) exited with exit code 1
+crm_postgres           | 2026-06-01 18:17:19.997 UTC [27] LOG:  shutting down
+crm_postgres           | 2026-06-01 18:17:19.999 UTC [27] LOG:  checkpoint starting: shutdown immediate
+crm_postgres           | 2026-06-01 18:17:20.008 UTC [27] LOG:  checkpoint complete: wrote 0 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.011 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=582 kB
+crm_postgres           | 2026-06-01 18:17:20.028 UTC [1] LOG:  database system is shut down
+crm_postgres           | 
+crm_postgres           | PostgreSQL Database directory appears to contain a database; Skipping initialization
+crm_postgres           | 
+crm_postgres           | 2026-06-01 18:17:22.757 UTC [1] LOG:  starting PostgreSQL 15.18 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+crm_postgres           | 2026-06-01 18:17:22.757 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+crm_postgres           | 2026-06-01 18:17:22.757 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+crm_postgres           | 2026-06-01 18:17:22.762 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+crm_postgres           | 2026-06-01 18:17:22.810 UTC [29] LOG:  database system was shut down at 2026-06-01 18:17:20 UTC
+crm_postgres           | 2026-06-01 18:17:22.844 UTC [1] LOG:  database system is ready to accept connections
+contact_service        | [31m[Nest] 18  - [39m06/01/2026, 6:17:44 PM [31m  ERROR[39m [38;5;3m[ExceptionHandler] [39m[31m@prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.[39m
+contact_service        | Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
+contact_service        |     at new PrismaClient (/app/node_modules/.prisma/client/default.js:43:11)
+contact_service        |     at PrismaService (/app/src/prisma/prisma.service.ts:5:8)
+contact_service        |     at Injector.instantiateClass (/app/node_modules/@nestjs/core/injector/injector.js:373:19)
+contact_service        |     at callback (/app/node_modules/@nestjs/core/injector/injector.js:65:45)
+contact_service        |     at async Injector.resolveConstructorParams (/app/node_modules/@nestjs/core/injector/injector.js:145:24)
+contact_service        |     at async Injector.loadInstance (/app/node_modules/@nestjs/core/injector/injector.js:70:13)
+contact_service        |     at async Injector.loadProvider (/app/node_modules/@nestjs/core/injector/injector.js:98:9)
+contact_service        |     at async /app/node_modules/@nestjs/core/injector/instance-loader.js:56:13
+contact_service        |     at async Promise.all (index 3)
+contact_service        |     at async InstanceLoader.createInstancesOfProviders (/app/node_modules/@nestjs/core/injector/instance-loader.js:55:9)
+content_service        | 
+content_service        | > content-service@1.0.0 start
+content_service        | > node dist/main.js
+content_service        | 
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +264ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +302ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mContentModule dependencies initialized[39m[38;5;3m +12ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mContentController {/content}:[39m[38;5;3m +184ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/health, GET} route[39m[38;5;3m +9ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts, POST} route[39m[38;5;3m +5ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts, GET} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/status-counts, GET} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/template, GET} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/:id, GET} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/:id/status, PUT} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/:id/reschedule, PUT} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/:id, DELETE} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/bulk-upload, POST} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/ai/generate, POST} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/ai/best-times, GET} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/ai/best-times/heatmap, GET} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/media, POST} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/media, GET} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/media/:id, DELETE} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/media/:id, PUT} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 18  - [39m06/01/2026, 6:11:01 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +3ms[39m
+content_service        | Γ£à Content Service running on port 3004
+content_service        | npm error path /app
+content_service        | npm error command failed
+content_service        | npm error signal SIGTERM
+content_service        | npm error command sh -c node dist/main.js
+content_service        | npm notice
+content_service        | npm notice New major version of npm available! 10.8.2 -> 11.16.0
+content_service        | npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.16.0
+content_service        | npm notice To update run: npm install -g npm@11.16.0
+content_service        | npm notice
+content_service        | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-01T18_10_34_075Z-debug-0.log
+content_service        | 
+content_service        | > content-service@1.0.0 start
+content_service        | > node dist/main.js
+content_service        | 
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +180ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +215ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mContentModule dependencies initialized[39m[38;5;3m +4ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mContentController {/content}:[39m[38;5;3m +101ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/health, GET} route[39m[38;5;3m +5ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts, POST} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts, GET} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/status-counts, GET} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/template, GET} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/:id, GET} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/:id/status, PUT} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/:id/reschedule, PUT} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/:id, DELETE} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/posts/bulk-upload, POST} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/ai/generate, POST} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/ai/best-times, GET} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/ai/best-times/heatmap, GET} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/media, POST} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/media, GET} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/media/:id, DELETE} route[39m[38;5;3m +0ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/content/media/:id, PUT} route[39m[38;5;3m +1ms[39m
+content_service        | [32m[Nest] 17  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +3ms[39m
+content_service        | Γ£à Content Service running on port 3004
+automation_service     | 
+automation_service     | > automation-service@1.0.0 start
+automation_service     | > node dist/main.js
+automation_service     | 
+automation_service     | [32m[Nest] 18  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+automation_service     | [33m[Nest] 18  - [39m06/01/2026, 6:10:50 PM [33m   WARN[39m [38;5;3m[ModuleTokenFactory] [39m[33mThe module "InternalCoreModule" is taking 19.54ms to serialize, this may be caused by larger objects statically assigned to the module. More details: https://github.com/nestjs/nest/issues/12738[39m[38;5;3m +47ms[39m
+automation_service     | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +968ms[39m
+automation_service     | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+automation_service     | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +585ms[39m
+automation_service     | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAutomationController {/automation}:[39m[38;5;3m +58ms[39m
+automation_service     | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/automation/workflows, GET} route[39m[38;5;3m +17ms[39m
+automation_service     | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +59ms[39m
+automation_service     | Automation Service running on port 3006
+automation_service     | npm error path /app
+automation_service     | npm error command failed
+automation_service     | npm error signal SIGTERM
+automation_service     | npm error command sh -c node dist/main.js
+automation_service     | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-01T18_10_34_170Z-debug-0.log
+automation_service     | 
+automation_service     | > automation-service@1.0.0 start
+automation_service     | > node dist/main.js
+automation_service     | 
+automation_service     | [32m[Nest] 17  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+automation_service     | [32m[Nest] 17  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +177ms[39m
+automation_service     | [32m[Nest] 17  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+automation_service     | [32m[Nest] 17  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +243ms[39m
+automation_service     | [32m[Nest] 17  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAutomationController {/automation}:[39m[38;5;3m +39ms[39m
+automation_service     | [32m[Nest] 17  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/automation/workflows, GET} route[39m[38;5;3m +13ms[39m
+automation_service     | [32m[Nest] 17  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +8ms[39m
+automation_service     | Automation Service running on port 3006
+admin_service          | 
+admin_service          | > admin-service@1.0.0 start
+admin_service          | > node dist/main.js
+admin_service          | 
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:54 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +363ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:55 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +3ms[39m
+admin_service          | (node:18) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+admin_service          | (Use `node --trace-deprecation ...` to show where the warning was created)
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +1056ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +3ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +343ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminController {/}:[39m[38;5;3m +74ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/login, POST} route[39m[38;5;3m +36ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/admin/create, POST} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/admin/seed, POST} route[39m[38;5;3m +3ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/admin/status, GET} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSettingsController {/settings}:[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/company, GET} route[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/company, PUT} route[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/preferences, PUT} route[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/notifications, GET} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/notifications, PUT} route[39m[38;5;3m +10ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings, GET} route[39m[38;5;3m +6ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mIntegrationController {/integrations}:[39m[38;5;3m +0ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/integrations, GET} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/integrations/:id, GET} route[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/integrations/:id/connect, POST} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/integrations/:id/disconnect, DELETE} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSystemConfigController {/system}:[39m[38;5;3m +0ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/config, GET} route[39m[38;5;3m +4ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/maintenance, PUT} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/feature-flags, PUT} route[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/backup, PUT} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/branding, PUT} route[39m[38;5;3m +6ms[39m
+billing_service        | [2J[3J[H[[90m6:10:53 PM[0m] Starting compilation in watch mode...
+billing_service        | 
+billing_service        | [[90m6:10:54 PM[0m] Found 0 errors. Watching for file changes.
+billing_service        | 
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:10:59 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:10:59 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +379ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:10:59 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +1ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:10:59 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +1ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +664ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +9ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mBillingController {/}:[39m[38;5;3m +12ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/plans, GET} route[39m[38;5;3m +6ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/seed-plans, POST} route[39m[38;5;3m +1ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/webhook, POST} route[39m[38;5;3m +11ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/checkout, POST} route[39m[38;5;3m +9ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/portal, POST} route[39m[38;5;3m +1ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/subscription, GET} route[39m[38;5;3m +2ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/cancel, POST} route[39m[38;5;3m +26ms[39m
+billing_service        | [32m[Nest] 24  - [39m06/01/2026, 6:11:00 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+billing_service        | Billing Service running on port 3011
+billing_service        | npm error path /app
+billing_service        | npm error command failed
+billing_service        | npm error signal SIGTERM
+billing_service        | npm error command sh -c nest start --watch
+billing_service        | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-01T18_10_33_934Z-debug-0.log
+billing_service        | [2J[3J[H[[90m6:17:30 PM[0m] Starting compilation in watch mode...
+billing_service        | 
+billing_service        | [[90m6:17:40 PM[0m] Found 0 errors. Watching for file changes.
+billing_service        | 
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +143ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +482ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +9ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mBillingController {/}:[39m[38;5;3m +5ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/plans, GET} route[39m[38;5;3m +5ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/seed-plans, POST} route[39m[38;5;3m +1ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/webhook, POST} route[39m[38;5;3m +1ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/checkout, POST} route[39m[38;5;3m +2ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/portal, POST} route[39m[38;5;3m +9ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/subscription, GET} route[39m[38;5;3m +3ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/billing/cancel, POST} route[39m[38;5;3m +2ms[39m
+billing_service        | [32m[Nest] 29  - [39m06/01/2026, 6:17:43 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +18ms[39m
+billing_service        | Billing Service running on port 3011
+social_media_service   | 
+social_media_service   | > social-media-service@1.0.0 start
+social_media_service   | > node dist/main.js
+social_media_service   | 
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:10:50 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1005ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:10:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +651ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSocialMediaController {/social-media}:[39m[38;5;3m +57ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/social-media/accounts, GET} route[39m[38;5;3m +6ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/social-media/publish, POST} route[39m[38;5;3m +1ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/social-media/engagement, GET} route[39m[38;5;3m +25ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:10:52 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +3ms[39m
+social_media_service   | Social Media Service running on port 3003
+social_media_service   | npm error path /app
+social_media_service   | npm error command failed
+social_media_service   | npm error signal SIGTERM
+social_media_service   | npm error command sh -c node dist/main.js
+social_media_service   | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-01T18_10_33_623Z-debug-0.log
+social_media_service   | 
+social_media_service   | > social-media-service@1.0.0 start
+social_media_service   | > node dist/main.js
+social_media_service   | 
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+social_media_service   | [33m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [33m   WARN[39m [38;5;3m[ModuleTokenFactory] [39m[33mThe module "TypeOrmCoreModule" is taking 19.98ms to serialize, this may be caused by larger objects statically assigned to the module. More details: https://github.com/nestjs/nest/issues/12738[39m[38;5;3m +34ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +153ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:17:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +2ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +479ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSocialMediaController {/social-media}:[39m[38;5;3m +18ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/social-media/accounts, GET} route[39m[38;5;3m +5ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/social-media/publish, POST} route[39m[38;5;3m +2ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/social-media/engagement, GET} route[39m[38;5;3m +1ms[39m
+social_media_service   | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +8ms[39m
+social_media_service   | Social Media Service running on port 3003
+campaign_service       | 
+campaign_service       | > campaign-service@1.0.0 start
+campaign_service       | > node dist/main.js
+campaign_service       | 
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:57 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:57 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +326ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:57 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +8ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:57 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBullModule dependencies initialized[39m[38;5;3m +0ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:57 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHttpModule dependencies initialized[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:57 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:57 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBullModule dependencies initialized[39m[38;5;3m +43ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:57 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBullModule dependencies initialized[39m[38;5;3m +0ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +995ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCampaignModule dependencies initialized[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCampaignController {/campaigns}:[39m[38;5;3m +37ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns, POST} route[39m[38;5;3m +9ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns, GET} route[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/compare, GET} route[39m[38;5;3m +6ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id, GET} route[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id, PUT} route[39m[38;5;3m +7ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id/status, PATCH} route[39m[38;5;3m +2ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id, DELETE} route[39m[38;5;3m +5ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id/roi, GET} route[39m[38;5;3m +5ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id/ab-test, POST} route[39m[38;5;3m +10ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id/ab-test, GET} route[39m[38;5;3m +19ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:10:58 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +31ms[39m
+campaign_service       | Campaign Service running on port 3007
+campaign_service       | npm error path /app
+campaign_service       | npm error command failed
+campaign_service       | npm error signal SIGTERM
+campaign_service       | npm error command sh -c node dist/main.js
+campaign_service       | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-01T18_10_32_445Z-debug-0.log
+campaign_service       | 
+campaign_service       | > campaign-service@1.0.0 start
+campaign_service       | > node dist/main.js
+campaign_service       | 
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +253ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +7ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/health, GET} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSubscriptionPlanController {/subscription-plans}:[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/subscription-plans, GET} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/subscription-plans/:id, GET} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/subscription-plans, POST} route[39m[38;5;3m +9ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/subscription-plans/:id, PUT} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/subscription-plans/:id, DELETE} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +0ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/login, POST} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/refresh, POST} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/logout, POST} route[39m[38;5;3m +0ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:10:56 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +9ms[39m
+admin_service          | Admin Service running on port 3001
+admin_service          | npm error path /app
+admin_service          | npm error command failed
+admin_service          | npm error signal SIGTERM
+admin_service          | npm error command sh -c node dist/main.js
+admin_service          | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-01T18_10_31_904Z-debug-0.log
+admin_service          | 
+admin_service          | > admin-service@1.0.0 start
+admin_service          | > node dist/main.js
+admin_service          | 
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +286ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +1ms[39m
+admin_service          | (node:18) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+admin_service          | (Use `node --trace-deprecation ...` to show where the warning was created)
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +616ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +33ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +3ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminController {/}:[39m[38;5;3m +17ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/login, POST} route[39m[38;5;3m +19ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/admin/create, POST} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/admin/seed, POST} route[39m[38;5;3m +6ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/admin/status, GET} route[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSettingsController {/settings}:[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/company, GET} route[39m[38;5;3m +3ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/company, PUT} route[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/preferences, PUT} route[39m[38;5;3m +0ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/notifications, GET} route[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings/notifications, PUT} route[39m[38;5;3m +5ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/settings, GET} route[39m[38;5;3m +4ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mIntegrationController {/integrations}:[39m[38;5;3m +0ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/integrations, GET} route[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/integrations/:id, GET} route[39m[38;5;3m +3ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/integrations/:id/connect, POST} route[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/integrations/:id/disconnect, DELETE} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSystemConfigController {/system}:[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/config, GET} route[39m[38;5;3m +0ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/maintenance, PUT} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/feature-flags, PUT} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/backup, PUT} route[39m[38;5;3m +0ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/branding, PUT} route[39m[38;5;3m +3ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/system/health, GET} route[39m[38;5;3m +3ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSubscriptionPlanController {/subscription-plans}:[39m[38;5;3m +2ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/subscription-plans, GET} route[39m[38;5;3m +3ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/subscription-plans/:id, GET} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/subscription-plans, POST} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/subscription-plans/:id, PUT} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/subscription-plans/:id, DELETE} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/login, POST} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/refresh, POST} route[39m[38;5;3m +1ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/logout, POST} route[39m[38;5;3m +0ms[39m
+admin_service          | [32m[Nest] 18  - [39m06/01/2026, 6:17:30 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +9ms[39m
+admin_service          | Admin Service running on port 3001
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBullModule dependencies initialized[39m[38;5;3m +0ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHttpModule dependencies initialized[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBullModule dependencies initialized[39m[38;5;3m +15ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBullModule dependencies initialized[39m[38;5;3m +0ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +380ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCampaignModule dependencies initialized[39m[38;5;3m +0ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCampaignController {/campaigns}:[39m[38;5;3m +6ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns, POST} route[39m[38;5;3m +7ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns, GET} route[39m[38;5;3m +2ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/compare, GET} route[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id, GET} route[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id, PUT} route[39m[38;5;3m +2ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id/status, PATCH} route[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id, DELETE} route[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id/roi, GET} route[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id/ab-test, POST} route[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/campaigns/:id/ab-test, GET} route[39m[38;5;3m +1ms[39m
+campaign_service       | [32m[Nest] 18  - [39m06/01/2026, 6:17:32 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +13ms[39m
+campaign_service       | Campaign Service running on port 3007

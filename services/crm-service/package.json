@@ -9,12 +9,21 @@
     "build": "nest build"
   },
   "dependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@nestjs/cli": "^10.0.0",
     "@nestjs/common": "^10.0.0",
     "@nestjs/core": "^10.0.0",
+    "@nestjs/mapped-types": "^2.1.1",
+    "@nestjs/platform-express": "^11.1.19",
     "@nestjs/typeorm": "^9.0.0",
-    "typeorm": "^0.3.0",
+    "class-validator": "^0.15.1",
     "pg": "^8.11.0",
     "reflect-metadata": "^0.1.13",
-    "rxjs": "^7.8.0"
+    "rxjs": "^7.8.0",
+    "sqlite3": "^6.0.1",
+    "typeorm": "^0.3.0"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.21"
   }
 }

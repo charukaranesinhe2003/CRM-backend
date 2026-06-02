@@ -12,6 +12,9 @@ export class ProxyService {
     automation: process.env.AUTOMATION_SERVICE_URL || 'http://localhost:3006',
     campaign: process.env.CAMPAIGN_SERVICE_URL || 'http://localhost:3007',
     engagement: process.env.ENGAGEMENT_SERVICE_URL || 'http://localhost:3008',
+    contact: process.env.CONTACT_SERVICE_URL || 'http://localhost:3009',
+    unifiedInbox: process.env.UNIFIED_INBOX_SERVICE_URL || 'http://localhost:3010',
+    billing: process.env.BILLING_SERVICE_URL || 'http://localhost:3009',
   };
 
   constructor(private httpService: HttpService) {}

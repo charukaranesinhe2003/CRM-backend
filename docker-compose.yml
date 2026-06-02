@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   postgres:
     image: postgres:15-alpine
@@ -23,16 +21,19 @@ services:
     ports:
       - "3001:3001"
     environment:
-      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: crm_user
+      DB_PASSWORD: crm_password
+      DB_NAME: crm_db
+      JWT_SECRET: ${JWT_SECRET:-supersecretkey}
+      JWT_EXPIRATION: 24h
       NODE_ENV: development
       SERVICE_PORT: 3001
     depends_on:
       - postgres
     networks:
       - crm_network
-    volumes:
-      - ./services/admin-service:/app
-      - /app/node_modules
 
   analytics-service:
     build:
@@ -49,9 +50,6 @@ services:
       - postgres
     networks:
       - crm_network
-    volumes:
-      - ./services/analytics-service:/app
-      - /app/node_modules
 
   social-media-service:
     build:
@@ -68,9 +66,14 @@ services:
       - postgres
     networks:
       - crm_network
-    volumes:
-      - ./services/social-media-service:/app
-      - /app/node_modules
+
+  redis:
+    image: redis:7-alpine
+    container_name: crm_redis
+    ports:
+      - "6379:6379"
+    networks:
+      - crm_network
 
   content-service:
     build:
@@ -83,13 +86,13 @@ services:
       DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
       NODE_ENV: development
       SERVICE_PORT: 3004
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
     depends_on:
       - postgres
+      - redis
     networks:
       - crm_network
-    volumes:
-      - ./services/content-service:/app
-      - /app/node_modules
 
   crm-service:
     build:
@@ -106,9 +109,6 @@ services:
       - postgres
     networks:
       - crm_network
-    volumes:
-      - ./services/crm-service:/app
-      - /app/node_modules
 
   automation-service:
     build:
@@ -125,9 +125,6 @@ services:
       - postgres
     networks:
       - crm_network
-    volumes:
-      - ./services/automation-service:/app
-      - /app/node_modules
 
   campaign-service:
     build:
@@ -139,14 +136,20 @@ services:
     environment:
       DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
       NODE_ENV: development
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: crm_user
+      DB_PASSWORD: crm_password
+      DB_NAME: crm_db
       SERVICE_PORT: 3007
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      META_ADS_API_URL: ${META_ADS_API_URL:-https://mock-meta-ads-api.local}
+      LINKEDIN_ADS_API_URL: ${LINKEDIN_ADS_API_URL:-https://mock-linkedin-ads-api.local}
     depends_on:
       - postgres
     networks:
       - crm_network
-    volumes:
-      - ./services/campaign-service:/app
-      - /app/node_modules
 
   engagement-service:
     build:
@@ -163,9 +166,73 @@ services:
       - postgres
     networks:
       - crm_network
-    volumes:
-      - ./services/engagement-service:/app
-      - /app/node_modules
+
+  contact-service:
+    build:
+      context: ./services/contact-service
+      dockerfile: Dockerfile
+    container_name: contact_service
+    ports:
+      - "3009:3009"
+    environment:
+      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db
+      NODE_ENV: development
+      SERVICE_PORT: 3009
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: crm_user
+      DB_PASSWORD: crm_password
+      DB_NAME: crm_db
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
+
+  unified-inbox-service:
+    build:
+      context: ./services/unified-inbox-service
+      dockerfile: Dockerfile
+    container_name: unified_inbox_service
+    ports:
+      - "3010:3010"
+    environment:
+      DATABASE_URL: postgresql://crm_user:crm_password@postgres:5432/crm_db?schema=unified_inbox
+      NODE_ENV: development
+      SERVICE_PORT: 3010
+      META_APP_ID: ${META_APP_ID:-your_app_id}
+      META_APP_SECRET: ${META_APP_SECRET:-your_app_secret}
+      META_OAUTH_CALLBACK: ${META_OAUTH_CALLBACK:-http://localhost:3010/auth/facebook/callback}
+      META_VERIFY_TOKEN: ${META_VERIFY_TOKEN:-verify_token_example}
+      FRONTEND_URL: http://localhost:3011
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
+
+  billing-service:
+    build:
+      context: ./services/billing-service
+      dockerfile: Dockerfile
+    container_name: billing_service
+    ports:
+      - "3011:3011"
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: crm_user
+      DB_PASSWORD: crm_password
+      DB_NAME: crm_db
+      JWT_SECRET: ${JWT_SECRET:-supersecretkey}
+      JWT_EXPIRATION: 24h
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:3100}
+      NODE_ENV: development
+      SERVICE_PORT: 3011
+    depends_on:
+      - postgres
+    networks:
+      - crm_network
 
   api-gateway:
     build:
@@ -176,6 +243,9 @@ services:
       - "3000:3000"
     environment:
       NODE_ENV: development
+      JWT_SECRET: ${JWT_SECRET:-supersecretkey}
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:3100}
+      BILLING_SERVICE_URL: http://billing-service:3011
       ADMIN_SERVICE_URL: http://admin-service:3001
       ANALYTICS_SERVICE_URL: http://analytics-service:3002
       SOCIAL_MEDIA_SERVICE_URL: http://social-media-service:3003
@@ -184,6 +254,8 @@ services:
       AUTOMATION_SERVICE_URL: http://automation-service:3006
       CAMPAIGN_SERVICE_URL: http://campaign-service:3007
       ENGAGEMENT_SERVICE_URL: http://engagement-service:3008
+      CONTACT_SERVICE_URL: http://contact-service:3009
+      UNIFIED_INBOX_SERVICE_URL: http://unified-inbox-service:3010
     depends_on:
       - admin-service
       - analytics-service
@@ -193,11 +265,11 @@ services:
       - automation-service
       - campaign-service
       - engagement-service
+      - contact-service
+      - unified-inbox-service
+      - billing-service
     networks:
       - crm_network
-    volumes:
-      - ./services/api-gateway:/app
-      - /app/node_modules
 
 volumes:
   postgres_data:

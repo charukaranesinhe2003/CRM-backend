@@ -1,0 +1,76 @@
+// Prisma Schema for Contact Service
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Contact model
+model Contact {
+  id              String   @id @default(uuid())
+  firstName       String?
+  lastName        String?
+  email           String?  @unique
+  phone           String?
+  socialHandles   Json?    // Array of handles like [{platform: 'twitter', handle: '@user'}]
+  leadScore       Int      @default(0)
+  tags            String[] // Array of tags
+  source          String?  // e.g., 'manual', 'import', 'webhook'
+  campaignSource  String?  // UTM source or Campaign ID
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  deals           Deal[]
+
+  @@index([email])
+  @@map("contacts")
+}
+
+// Pipeline Stage
+model PipelineStage {
+  id        String   @id @default(uuid())
+  name      String   // e.g., "Lead", "Meeting Booked", "Proposal Sent"
+  color     String   @default("#e2e8f0")
+  order     Int      // To sort the columns
+  systemStatus String @default("OPEN") // OPEN, WON, LOST
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  deals     Deal[]
+
+  @@map("pipeline_stages")
+}
+
+// Deal
+model Deal {
+  id          String   @id @default(uuid())
+  name        String
+  value       Float    @default(0.0)
+  contactId   String
+  contact     Contact  @relation(fields: [contactId], references: [id], onDelete: Cascade)
+  stageId     String
+  stage       PipelineStage @relation(fields: [stageId], references: [id])
+  lossReasonId String?
+  lossReason  LossReason? @relation(fields: [lossReasonId], references: [id])
+  customLossReason String? // If loss reason is "Other"
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([contactId])
+  @@index([stageId])
+  @@map("deals")
+}
+
+// Dynamic Loss Reasons for Deals
+model LossReason {
+  id        String   @id @default(uuid())
+  name      String   @unique // e.g., "Too Expensive", "Ghosted", "Competitor"
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  deals     Deal[]
+
+  @@map("loss_reasons")
+}

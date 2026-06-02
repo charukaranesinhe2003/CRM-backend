@@ -1,0 +1,155 @@
+// Prisma Schema for Unified Inbox Service
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// User model - represents CRM users who can connect social accounts
+model User {
+  id             String          @id @default(uuid())
+  email          String          @unique
+  name           String?
+  role           String          @default("user") // user, manager, admin
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+  socialAccounts SocialAccount[]
+  conversations  Conversation[]
+  messages       Message[]       @relation("UserMessages")
+
+  @@map("users")
+}
+
+// Social Account - stores connected Facebook/Instagram/X/LinkedIn pages
+model SocialAccount {
+  id            String         @id @default(uuid())
+  userId        String
+  user          User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  platform      String // facebook, instagram, twitter, linkedin
+  platformId    String // The page/account ID from the platform
+  platformName  String? // Display name of the page
+  accessToken   String // Long-lived page access token
+  refreshToken  String? // For platforms that support refresh tokens
+  tokenExpiry   DateTime? // When the token expires
+  isActive      Boolean        @default(true)
+  aiAutoReplyEnabled Boolean   @default(false)
+  aiAutoReplyPrompt  String?   @db.Text
+  metadata      Json? // Additional platform-specific data
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  conversations Conversation[]
+  reviews       Review[]
+
+  @@unique([platform, platformId])
+  @@map("social_accounts")
+}
+
+// Conversation - represents a thread with a customer
+model Conversation {
+  id              String        @id @default(uuid())
+  socialAccountId String
+  socialAccount   SocialAccount @relation(fields: [socialAccountId], references: [id], onDelete: Cascade)
+  customerId      String // The customer's ID on the platform (PSID for Facebook)
+  customerName    String? // Customer's display name
+  customerAvatar  String? // Customer's profile picture URL
+  platform        String // facebook, instagram, twitter, linkedin
+  status          String        @default("open") // open, closed, archived
+  assignedToId    String?
+  assignedTo      User?         @relation(fields: [assignedToId], references: [id])
+  lastMessageAt   DateTime      @default(now())
+  unreadCount     Int           @default(0)
+  sentimentScore  Float?
+  sentimentLabel  String?
+  isEscalated     Boolean       @default(false)
+  metadata        Json? // Additional conversation metadata
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+  messages        Message[]
+
+  @@index([socialAccountId])
+  @@index([customerId])
+  @@index([status])
+  @@index([lastMessageAt])
+  @@index([isEscalated])
+  @@map("conversations")
+}
+
+// Message - individual messages in a conversation
+model Message {
+  id             String       @id @default(uuid())
+  conversationId String
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  platformId     String? // Message ID from the platform
+  senderId       String // Who sent the message (customer ID or page ID)
+  senderType     String // customer or agent
+  content        String       @db.Text
+  contentType    String       @default("text") // text, image, video, file
+  attachments    Json? // Array of attachment URLs and metadata
+  isRead         Boolean      @default(false)
+  sentimentScore Float?
+  sentimentLabel String?
+  sentBy         User?        @relation("UserMessages", fields: [sentById], references: [id])
+  sentById       String?
+  sentAt         DateTime     @default(now())
+  deliveredAt    DateTime?
+  readAt         DateTime?
+  metadata       Json? // Additional message metadata
+  createdAt      DateTime     @default(now())
+
+  @@index([conversationId])
+  @@index([sentAt])
+  @@map("messages")
+}
+
+// Webhook Event Log - for debugging and audit trail
+model WebhookEvent {
+  id        String   @id @default(uuid())
+  platform  String
+  eventType String
+  payload   Json
+  processed Boolean  @default(false)
+  error     String?  @db.Text
+  createdAt DateTime @default(now())
+
+  @@index([platform])
+  @@index([processed])
+  @@index([createdAt])
+  @@map("webhook_events")
+}
+
+// Template - canned responses/macros
+model Template {
+  id        String   @id @default(uuid())
+  name      String
+  category  String   @default("general")
+  content   String   @db.Text
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("templates")
+}
+
+// Review - stores Google My Business and Facebook reviews
+model Review {
+  id              String        @id @default(uuid())
+  socialAccountId String
+  socialAccount   SocialAccount @relation(fields: [socialAccountId], references: [id], onDelete: Cascade)
+  platformId      String?       // The review ID from the platform
+  authorName      String
+  authorAvatar    String?
+  rating          Int           // 1 to 5 stars
+  content         String?       @db.Text
+  reply           String?       @db.Text // The owner's reply
+  isReplied       Boolean       @default(false)
+  postedAt        DateTime      @default(now())
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  @@index([socialAccountId])
+  @@index([rating])
+  @@index([isReplied])
+  @@map("reviews")
+}
